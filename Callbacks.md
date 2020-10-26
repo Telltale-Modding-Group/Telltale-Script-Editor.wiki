@@ -7,7 +7,7 @@ Below is an example of how to use a callback.
 
 ```
 local OnCallbackFired = function()
-  --Code within this method run when the callback is fired!
+  --Code within this method runs when the callback is fired!
 end
 
 Callback_OnPostUpdate:Add(OnCallbackFired)
