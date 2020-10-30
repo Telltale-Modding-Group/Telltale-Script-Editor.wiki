@@ -1,1 +1,1 @@
-### The Telltale Modding Group is in no way associated with, endorsed by, or otherwise related to Telltale Games or Skybound. We are a group of fans working to improve the documentation on modding games built with the Telltale Tool.
+### The Telltale Modding Group is in no way associated with, endorsed by, or otherwise related to Telltale Games or Skybound. We are a group of fans working to improve the documentation and tools for modding games built with the Telltale Tool.
