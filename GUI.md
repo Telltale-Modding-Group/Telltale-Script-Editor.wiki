@@ -3,6 +3,8 @@ The Telltale Tool contains many GUI methods & classes. Here are a few essentials
 # Dialog Boxes
 The humble Dialog Box - a simple, yet crucial, part of almost every user interface. The Telltale Tool has two known types of dialog boxes, and thankfully, they're both very easy to implement!
 
+> ### It is highly recommended that you call [WidgetInputHandler_EnableInput(false)](#widgetinputhandler_enableinputbool) before creating dialog or input boxes. This will prevent unintentional interactions with other GUI elements. Be sure to re-enable it after!
+
 ## Dialog Box - Okay
 
 Displays some text along with a button to acknowledge it. That's literally it - nothing fancy here.
@@ -31,3 +33,33 @@ end
 The above code produces the following result:
 
 ![Dialog Box - Yes / No](https://raw.githubusercontent.com/droyti/droyti.github.io/master/screenshots/areyousure.png)
+
+## User Input Box
+Need to get input from the user? User input boxes are your best friend!
+> Please note that Text Entry Boxes _only_ work on PC as they require keyboard input!
+
+### Example
+```
+local enteredText, cancel = Menu_OpenTextEntryBox("Default Text", Menu_Text("Dialog Description"))
+  
+if cancel then
+  --Cancel returns true if the user clicks the 'cancel' button.
+  DialogBox_Okay("You cancelled the input box!")
+  return
+end
+
+--enteredText is now a string containing the user input!
+DialogBox_Okay("You entered: " .. enteredText)
+```
+
+The above code produces the following result:
+
+![Input Dialog](https://raw.githubusercontent.com/droyti/droyti.github.io/master/screenshots/input.png)
+***
+
+# Miscellaneous
+These methods interact with the GUI in various different ways depending on how & when they're used.
+
+## WidgetInputHandler_EnableInput(bool)
+
+Set whether or not UI widgets should process user input. Takes a boolean.
