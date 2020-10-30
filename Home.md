@@ -4,4 +4,4 @@ Welcome to the Telltale Script Editor wiki! Here, you'll find information about 
 
 [Callbacks](/Telltale-Modding-Group/Telltale-Script-Editor/wiki/callbacks)
 
-[GUI](/Telltale-Modding-Group/Telltale-Script-Editor/wiki/callbacks)
+[GUI](/Telltale-Modding-Group/Telltale-Script-Editor/wiki/gui)
