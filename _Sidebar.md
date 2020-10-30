@@ -1,2 +1,3 @@
 # [Home](home)
-## [Callbacks](callbacks)
+[Callbacks](callbacks)
+[GUI](gui)
