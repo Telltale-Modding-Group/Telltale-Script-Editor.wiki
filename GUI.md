@@ -1,7 +1,7 @@
 The Telltale Tool contains many GUI methods & classes. Here are a few essentials you should keep in your toolkit!
 
 # Dialog Boxes
-The humble Dialog Box - a simple, yet crucial, part of almost every user interface. The Telltale Tool has two known types of dialog boxes, and thankfully, they're both very easy to implement!
+The humble Dialog Box - a simple, yet crucial, part of almost every user interface. The Telltale Tool has three known types of dialog boxes, and thankfully, they're both very easy to implement!
 
 > ### It is highly recommended that you call [WidgetInputHandler_EnableInput(false)](#widgetinputhandler_enableinputbool) before creating dialog or input boxes. This will prevent unintentional interactions with other GUI elements. Be sure to re-enable it after!
 
