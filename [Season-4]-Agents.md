@@ -2,10 +2,10 @@ These are the many functions in relation to agents that can be found in S4 in th
 
 NOTE: Some of these are vague or their true function or return type has yet to be known. We will do our best to describe them but experimentation and more research is necessary to determine what these functions/values actually do.
 
-# Agents
+# **Agents**
 **Summary: Agents are akin to 'GameObjects' which can represent characters, props, or scenery. Essentially they are containers for almost any type of object.**
 
-## Agent Transformations
+# Agent Transformations
 These are transformation functions for agent types (position, rotation).
 ### Get Values
 ***AgentGetPos(agent)***
