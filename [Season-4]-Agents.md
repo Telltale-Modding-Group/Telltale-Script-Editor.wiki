@@ -126,15 +126,15 @@ These are transformation functions for agent types (position, rotation).
 - **agent** is the given agent.
 - **returns** a boolean (true, false) of whether an agent exists or not.
 
-***AgentHasNode(agent, "node name")***?
-- **agent** is the given agent.
-- **"node name"** is a string of the node name?
-- **returns** a boolean (true, false) of whether an agent has the given node?
-
 ***AgentHasProperty(agent, "property name")***
 - **agent** is the given agent.
 - **"property name"** is a string of the property name
 - **returns** a boolean (true, false) of whether an agent has the given property.
+
+***AgentHasNode(agent, "node name")***?
+- **agent** is the given agent.
+- **"node name"** is a string of the node name?
+- **returns** a boolean (true, false) of whether an agent has the given node?
 
 ***AgentIsParentProperty(agent, "parent property name")***?
 - **agent** is the given agent.
@@ -153,6 +153,43 @@ These are transformation functions for agent types (position, rotation).
 - **agent** is the given agent.
 - **pos** is the position vector (x, y, z) where the agent will face towards.
 - **function** that rotates an agent to face the given position.
+
+***AgentSetProperty(agent, "property name", propertyValue)***
+- **agent** is the given agent.
+- **"property name"** is the name of the property that will be set.
+- **propertyValue** is the value that will be set to the given property name?
+- **function** sets the given property name with the given property value.
+
+***AgentSetSceneProperty(agent, "property name", propertyValue)***?
+- **agent** is the given agent.
+- **"property name"** is the name of the scene property that will be set?
+- **propertyValue** is the value that will be set to the given scene property name?
+- **function** sets the given scene property name with the given scene property value?
+
+***AgentSetState(agent, state)***?
+- **agent** is the given agent.
+- **state** is the given state of the object?
+- **function** sets the state of the given agent?
+
+***AgentAddOnDestroyCallback(agent, function)***?
+- **agent** is the given agent.
+- **function** is the given function to be called on destroy.
+- **function** that adds a **function** that will be called when the given agent is destroyed.
+
+***AgentAttach(agent, attachAgent, true)***?
+- **agent** is the given agent.
+- **attachAgent** is the given agent to be attached to **agent**.
+- **true** is unknown.
+- **function** that attaches the **attachAgent** to the **agent**.
+
+***AgentDetatch(agent, true)***?
+- **agent** is the given agent.
+- **true** is unknown.
+- **function** that detatches an agent?
+
+***AgentToModels(agent)***?
+- **agent** is the given agent.
+- **returns** the models of the given agent?
 
 ***AgentGetAnglesTo(target, pos)***?
 - **target** is unknown.
