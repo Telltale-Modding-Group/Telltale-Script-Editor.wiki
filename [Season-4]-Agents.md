@@ -7,7 +7,7 @@ Some functions are 'marked' with a ***question mark*** and this means that we ar
 # **Agents**
 **Summary: Agents are akin to 'GameObjects' which can represent characters, props, or scenery. Essentially they are containers for almost any type of object.**
 
-## Agent Transformations
+## [Transformations]
 These are transformation functions for agent types (position, rotation).
 ### Get Values
 ***AgentGetPos(agent)***
@@ -30,7 +30,7 @@ These are transformation functions for agent types (position, rotation).
 - **agent** is the given agent.
 - **returns** the world rotation or 'rot' vector (x, y, z) of the given agent.
 
-### Set Values
+### [Set Values]
 
 ***AgentSetPos(agent, pos)***
 - **agent** is the given agent.
@@ -52,7 +52,7 @@ These are transformation functions for agent types (position, rotation).
 - **rot** is the new rotation vector (x, y, z).
 - **function** that sets the world rotation of an agent.
 
-### Vectors
+### [Vectors]
 
 ***AgentLocalToWorld(agent, pos)***
 - **agent** is the given agent.
@@ -69,7 +69,7 @@ These are transformation functions for agent types (position, rotation).
 - **true** is unknown at this time.
 - **returns** the right vector of the given agent.
 
-## Primary Agent Functions
+## [Primary Agent Functions]
 
 ***AgentFind(name)***
 - **name** is the name (string) of the agent to find.
@@ -116,7 +116,7 @@ These are transformation functions for agent types (position, rotation).
 - **Renamer** is unknown.
 - **function** that duplicates an agent?
 
-### Booleans
+### [Booleans]
 
 ***AgentIsHidden(agent)***
 - **agent** is the given agent.
@@ -141,7 +141,7 @@ These are transformation functions for agent types (position, rotation).
 - **"parent property name"** is a string of the parent property name?
 - **returns** a boolean (true, false) of whether an agent is the given parent property?
 
-### Other Functions
+### [Other Functions]
 
 ***AgentTurnTowards(agent, speed, pos)***
 - **agent** is the given agent.
