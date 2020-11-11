@@ -154,7 +154,7 @@ These are transformation functions for agent types (position, rotation).
 - **pos** is the position vector (x, y, z) where the agent will face towards.
 - **function** that rotates an agent to face the given position.
 
-***AgentGetAnglesTo(target, pos)***
+***AgentGetAnglesTo(target, pos)***?
 - **target** is unknown.
 - **pos** is the position vector (x, y, z)
 - **function** is unknown as of this time.
