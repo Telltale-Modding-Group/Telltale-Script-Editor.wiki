@@ -5,7 +5,7 @@ NOTE: Some of these are vague or their true function or return type has yet to b
 # **Agents**
 **Summary: Agents are akin to 'GameObjects' which can represent characters, props, or scenery. Essentially they are containers for almost any type of object.**
 
-# Agent Transformations
+## Agent Transformations
 These are transformation functions for agent types (position, rotation).
 ### Get Values
 ***AgentGetPos(agent)***
