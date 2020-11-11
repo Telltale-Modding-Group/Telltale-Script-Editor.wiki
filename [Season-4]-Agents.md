@@ -128,17 +128,17 @@ These are transformation functions for agent types (position, rotation).
 
 ***AgentHasNode(agent, "node name")***?
 - **agent** is the given agent.
-- **"node name" is a string of the node name?
+- **"node name"** is a string of the node name?
 - **returns** a boolean (true, false) of whether an agent has the given node?
 
 ***AgentHasProperty(agent, "property name")***
 - **agent** is the given agent.
-- **"property name" is a string of the property name
+- **"property name"** is a string of the property name
 - **returns** a boolean (true, false) of whether an agent has the given property.
 
 ***AgentIsParentProperty(agent, "parent property name")***?
 - **agent** is the given agent.
-- **"parent property name" is a string of the parent property name?
+- **"parent property name"** is a string of the parent property name?
 - **returns** a boolean (true, false) of whether an agent is the given parent property?
 
 ### Other Functions
