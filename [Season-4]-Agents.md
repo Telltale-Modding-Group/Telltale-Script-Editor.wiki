@@ -7,7 +7,6 @@ NOTE: Some of these are vague or their true function or return type has yet to b
 ## Agent Transformations
 These are transformation functions for agent types (position, rotation)
 ### Get Values
-Gets values regarding the Agent
 ***AgentGetPos(agent)***
 - **agent** is the given agent
 - **returns** the position or 'pos' vector (x, y, z) of the given agent.
