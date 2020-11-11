@@ -74,3 +74,13 @@ These are transformation functions for agent types (position, rotation).
 - **speed** is a float value defining the speed at which the agent turns.
 - **pos** is the position vector (x, y, z) of where the agent turns toward.
 - **function** that turns the given agent towards the given position at the given speed.
+
+***AgentFacePos(agent, pos)***
+- **agent** is the given agent.
+- **pos** is the position vector (x, y, z) where the agent will face towards.
+- **function** that rotates an agent to face the given position.
+
+***AgentGetAnglesTo(target, pos)***
+- **target** is unknown.
+- **pos** is the position vector (x, y, z)
+- **function** is unknown as of this time.
