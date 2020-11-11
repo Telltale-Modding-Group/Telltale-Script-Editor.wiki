@@ -67,6 +67,77 @@ These are transformation functions for agent types (position, rotation).
 - **true** is unknown at this time.
 - **returns** the right vector of the given agent.
 
+## Primary Agent Functions
+
+***AgentFind(name)***
+- **name** is the name (string) of the agent to find.
+- **returns** the agent object of the found agent.
+
+***AgentGetName(agent)***
+- **agent** is the given agent.
+- **returns** the name (string) of the given agent.
+
+***AgentGetParent(agent)***
+- **agent** is the given agent.
+- **returns** the parent agent object of the given agent.
+
+***AgentGetAttachments(agent)***?
+- **agent** is the given agent.
+- **returns** a list of objects that are attached to the given agent?
+
+***AgentGetProperties(agent)***
+- **agent** is the given agent.
+- **returns** the list of properties of the given agent.
+
+***AgentGetRuntimeProperties(agent)***
+- **agent** is the given agent.
+- **returns** the list of runtime properties of the given agent.
+
+***AgentCreate(agent, "name")***?
+- **agent** is the given agent?
+- **"name"** is the string of the new agent name?
+- **function** that creates an agent?
+
+***AgentDestroy(agent)***
+- **agent** is the given agent.
+- **function** that deletes the given agent.
+
+***AgentDuplicate(nil, parentName, false, false, true, true, true, nil, Renamer)***?
+- **nil** is unknown.
+- **parentName** is unknown.
+- **false** is unknown.
+- **false** is unknown.
+- **true** is unknown.
+- **true** is unknown.
+- **true** is unknown.
+- **nil** is unknown.
+- **Renamer** is unknown.
+
+### Booleans
+
+***AgentIsHidden(agent)***
+- **agent** is the given agent.
+- **returns** a boolean (true, false) of whether an agent is hidden or not.
+
+***AgentExists(agent)***
+- **agent** is the given agent.
+- **returns** a boolean (true, false) of whether an agent exists or not.
+
+***AgentHasNode(agent, "node name")***?
+- **agent** is the given agent.
+- **"node name" is a string of the node name?
+- **returns** a boolean (true, false) of whether an agent has the given node?
+
+***AgentHasProperty(agent, "property name")***
+- **agent** is the given agent.
+- **"property name" is a string of the property name
+- **returns** a boolean (true, false) of whether an agent has the given property.
+
+***AgentIsParentProperty(agent, "parent property name")***?
+- **agent** is the given agent.
+- **"parent property name" is a string of the parent property name?
+- **returns** a boolean (true, false) of whether an agent is the given parent property?
+
 ### Other Functions
 
 ***AgentTurnTowards(agent, speed, pos)***
