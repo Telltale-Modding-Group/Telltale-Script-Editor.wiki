@@ -18,7 +18,7 @@ These are transformation functions for agent types (position, rotation).
 - **agent** is the given agent.
 - **returns** the rotation or 'rot' vector (x, y, z) of the given agent.
 
-***AgentGetQuat(agent)***
+***AgentGetQuat(agent)***?
 - **agent** is the given agent.
 - **returns** the quaternion of the given agent.
 
