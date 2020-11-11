@@ -114,6 +114,7 @@ These are transformation functions for agent types (position, rotation).
 - **true** is unknown.
 - **nil** is unknown.
 - **Renamer** is unknown.
+- **function** that duplicates an agent?
 
 ### Booleans
 
