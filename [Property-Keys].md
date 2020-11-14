@@ -7,3 +7,8 @@ This page will contain all of the Property Keys that correspond to the given var
 
 **Light Color (color)**
 - 4281326393034255142
+
+## Environment Module (S1)
+
+**Fog Color (color)**
+- 5416356241638078242
