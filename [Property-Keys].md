@@ -8,10 +8,10 @@ This page will contain all of the Property Keys that correspond to the given var
 **Light Color (color)**
 - 4281326393034255142
 
-**Spot Light Inner Angle (number, in degrees)**
+**Spot Light Inner Angle (number, in degrees[1 - 180])**
 - 1169752224460102433
 
-**Spot Light Outer Angle (number, in degrees)**
+**Spot Light Outer Angle (number, in degrees[1 - 180])**
 - 596410821983666954
 
 **Light Near Clip Plane (Spotlight Only? number: 0.1)**
