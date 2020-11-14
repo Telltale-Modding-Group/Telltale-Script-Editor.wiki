@@ -1,4 +1,4 @@
-This page will contain all of the keys that correspond to the given variables.
+This page will contain all of the keys that correspond to the given variables. More will be listed as they are discovered.
 
 ## Light Agents
 
