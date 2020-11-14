@@ -14,13 +14,13 @@ This page will contain all of the Property Keys that correspond to the given var
 **Spot Light Outer Angle (number, in degrees)**
 - 596410821983666954
 
-**Light Near Clip Plane (Spotlight Only? number: 0.1)
+**Light Near Clip Plane (Spotlight Only? number: 0.1)**
 - 17375235324208571526
 
-**Light Indirect Multiplier (number)
+**Light Indirect Multiplier (number)**
 - 13406938452151364352
 
-**Light Range? (number: 0.05)
+**Light Range? (number: 0.05)**
 - 6895516104914333780
 
 ## Environment Module (S1)
