@@ -1,5 +1,14 @@
 This page contains the functions and names for the resources used in Definitive Edition.
 
+Worth noting that many of these resource sets encompass child archives, like
+- **_data**
+- **_voice**
+- **_ms**
+- **_txmesh**
+_ **_anichore**
+
+So enabling or disabling an archive also enables those assets/archives.
+
 ## Resource Names
 
 ### Main
@@ -52,4 +61,8 @@ This page contains the functions and names for the resources used in Definitive 
 
 ***ResourceSetEnable(name)***
 - Enables a resource
+- **name** is a string, name of the resource set (which are listed above)
+
+***ResourceSetDisable(name)***
+- Disables a resource
 - **name** is a string, name of the resource set (which are listed above)
