@@ -2,7 +2,7 @@ This page contains the functions and names for the resources used in Definitive 
 
 ## Resource Names
 
-## Main
+### Main
 - Project
 - Boot
 - Menu
@@ -47,3 +47,9 @@ This page contains the functions and names for the resources used in Definitive 
 - WalkingDead402
 - WalkingDead403
 - WalkingDead404
+
+## Functions
+
+***ResourceSetEnable(name)***
+- Enables a resource
+- **name** is a string, name of the resource set (which are listed above)
