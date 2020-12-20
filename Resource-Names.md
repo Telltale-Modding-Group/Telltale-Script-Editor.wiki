@@ -1,6 +1,6 @@
 This page contains the functions and names for the resources used in Definitive Edition.
 
-Worth noting that many of these resource sets encompass child archives, like the ones listed below so enabling or disabling an archive also changes the state of those assets/archives.
+Worth noting that many of these resource sets encompass child archives, like the ones listed below so enabling or disabling an archive also changes the state of those assets/archives as well.
 - **_data**
 - **_voice**
 - **_ms**
