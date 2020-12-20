@@ -1,6 +1,8 @@
 This page contains the functions and names for the resources used in Definitive Edition.
 
-## Main Resources
+## Resource Names
+
+## Main
 - Project
 - Boot
 - Menu
