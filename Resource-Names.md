@@ -5,7 +5,7 @@ Worth noting that many of these resource sets encompass child archives, like the
 - **_voice**
 - **_ms**
 - **_txmesh**
-_ **_anichore**
+- **_anichore**
 
 ## Resource Names
 
