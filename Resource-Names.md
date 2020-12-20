@@ -1,13 +1,11 @@
 This page contains the functions and names for the resources used in Definitive Edition.
 
-Worth noting that many of these resource sets encompass child archives, like
+Worth noting that many of these resource sets encompass child archives, like the ones listed below so enabling or disabling an archive also changes the state of those assets/archives.
 - **_data**
 - **_voice**
 - **_ms**
 - **_txmesh**
 _ **_anichore**
-
-So enabling or disabling an archive also enables those assets/archives.
 
 ## Resource Names
 
